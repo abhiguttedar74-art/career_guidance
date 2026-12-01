@@ -1,0 +1,202 @@
+[
+  {
+    "id": "cse",
+    "name": "Computer Science & Engineering",
+    "code": "CSE",
+    "icon": "💻",
+    "category": "Computing & IT",
+    "subjects": "Programming, algorithms, operating systems, databases and software systems.",
+    "careers": "Software engineering, cloud, backend, product development, research.",
+    "skills": "Python or Java, DSA, Git, databases, projects and internships."
+  },
+  {
+    "id": "cyber-security",
+    "name": "Cyber Security",
+    "code": "CSE / Cyber",
+    "icon": "🛡️",
+    "category": "Computing & IT",
+    "subjects": "Networks, operating systems, cryptography, secure coding and digital forensics.",
+    "careers": "Security analyst, penetration tester, SOC analyst, security engineer.",
+    "skills": "Linux, networking, Python, web security, labs and ethical practice."
+  },
+  {
+    "id": "ai-ml",
+    "name": "Artificial Intelligence & Machine Learning",
+    "code": "AI / ML",
+    "icon": "🤖",
+    "category": "Computing & IT",
+    "subjects": "Mathematics, statistics, machine learning, deep learning and data engineering.",
+    "careers": "ML engineer, AI engineer, data scientist, applied research.",
+    "skills": "Python, linear algebra, statistics, SQL, ML projects."
+  },
+  {
+    "id": "ise",
+    "name": "Information Science & Engineering",
+    "code": "ISE",
+    "icon": "🗃️",
+    "category": "Computing & IT",
+    "subjects": "Software, information systems, databases, networks and computing foundations.",
+    "careers": "Software developer, systems analyst, data and cloud roles.",
+    "skills": "DSA, databases, web development, cloud fundamentals."
+  },
+  {
+    "id": "ece",
+    "name": "Electronics & Communication",
+    "code": "ECE",
+    "icon": "📡",
+    "category": "Electronics & Electrical",
+    "subjects": "Circuits, signals, communication systems, embedded systems and VLSI.",
+    "careers": "Embedded engineer, VLSI, telecom, hardware validation, software.",
+    "skills": "C/C++, digital electronics, microcontrollers, HDL and lab projects."
+  },
+  {
+    "id": "eee",
+    "name": "Electrical & Electronics",
+    "code": "EEE",
+    "icon": "⚡",
+    "category": "Electronics & Electrical",
+    "subjects": "Electrical machines, power systems, control, electronics and energy.",
+    "careers": "Power engineer, EV systems, automation, renewable energy.",
+    "skills": "Circuit analysis, MATLAB/Simulink, PLC, power electronics."
+  },
+  {
+    "id": "me",
+    "name": "Mechanical Engineering",
+    "code": "ME",
+    "icon": "⚙️",
+    "category": "Mechanical & Manufacturing",
+    "subjects": "Mechanics, thermodynamics, manufacturing, materials and design.",
+    "careers": "Design, manufacturing, automotive, robotics, HVAC.",
+    "skills": "CAD, simulation, manufacturing basics, GD&T and projects."
+  },
+  {
+    "id": "ce",
+    "name": "Civil Engineering",
+    "code": "CE",
+    "icon": "🏗️",
+    "category": "Civil & Earth",
+    "subjects": "Structures, geotechnical, transport, water resources and construction.",
+    "careers": "Structural, site, transport, environmental and public works.",
+    "skills": "AutoCAD, surveying, estimation, structural analysis."
+  },
+  {
+    "id": "it",
+    "name": "Information Technology",
+    "code": "IT",
+    "icon": "🌐",
+    "category": "Computing & IT",
+    "subjects": "Software, networking, databases, infrastructure and information systems.",
+    "careers": "Software, network, cloud, DevOps and IT services.",
+    "skills": "Programming, networking, SQL, Linux, cloud."
+  },
+  {
+    "id": "ae",
+    "name": "Aerospace Engineering",
+    "code": "AE",
+    "icon": "✈️",
+    "category": "Mechanical & Manufacturing",
+    "subjects": "Aerodynamics, propulsion, flight mechanics, structures and control.",
+    "careers": "Aerospace design, testing, simulation, research.",
+    "skills": "Maths, CAD/CAE, programming, fluid mechanics."
+  },
+  {
+    "id": "che",
+    "name": "Chemical Engineering",
+    "code": "ChE",
+    "icon": "🧪",
+    "category": "Bio, Chemical & Emerging",
+    "subjects": "Process design, thermodynamics, transport phenomena and reaction engineering.",
+    "careers": "Process, energy, pharma, chemicals, safety and environment.",
+    "skills": "Process simulation, safety, process control."
+  },
+  {
+    "id": "bt",
+    "name": "Biotechnology",
+    "code": "BT",
+    "icon": "🧬",
+    "category": "Bio, Chemical & Emerging",
+    "subjects": "Biology, genetics, bioprocess, bioinformatics and laboratory methods.",
+    "careers": "Bioprocess, biotech, pharma, research, bioinformatics.",
+    "skills": "Lab methods, statistics, Python/R, bioinformatics."
+  },
+  {
+    "id": "ra",
+    "name": "Robotics & Automation",
+    "code": "RA",
+    "icon": "🦾",
+    "category": "Mechanical & Manufacturing",
+    "subjects": "Mechanics, electronics, control, sensors, embedded systems and AI.",
+    "careers": "Robotics, industrial automation, controls, integration.",
+    "skills": "C/C++, Python, ROS, PLC, sensors, control systems."
+  },
+  {
+    "id": "auto",
+    "name": "Automobile Engineering",
+    "code": "Auto",
+    "icon": "🚗",
+    "category": "Mechanical & Manufacturing",
+    "subjects": "Vehicle systems, engines, EVs, design and manufacturing.",
+    "careers": "Automotive design, testing, EV, production.",
+    "skills": "CAD, vehicle dynamics, electronics, EV fundamentals."
+  },
+  {
+    "id": "mct",
+    "name": "Mechatronics",
+    "code": "MCT",
+    "icon": "🔩",
+    "category": "Mechanical & Manufacturing",
+    "subjects": "Mechanical systems integrated with electronics, control and computing.",
+    "careers": "Automation, robotics, product development, controls.",
+    "skills": "CAD, microcontrollers, PLC, control and programming."
+  },
+  {
+    "id": "ice",
+    "name": "Instrumentation & Control",
+    "code": "ICE",
+    "icon": "🎛️",
+    "category": "Electronics & Electrical",
+    "subjects": "Sensors, measurement, industrial control and process automation.",
+    "careers": "Instrumentation, process control, calibration, automation.",
+    "skills": "PLC/SCADA, sensors, control theory, calibration."
+  },
+  {
+    "id": "agri",
+    "name": "Agricultural Engineering",
+    "code": "Agri",
+    "icon": "🌱",
+    "category": "Bio, Chemical & Emerging",
+    "subjects": "Farm machinery, irrigation, soil/water engineering and food processing.",
+    "careers": "Agri-tech, irrigation, machinery, rural infrastructure.",
+    "skills": "CAD, hydraulics, GIS, sensors and field work."
+  },
+  {
+    "id": "env",
+    "name": "Environmental Engineering",
+    "code": "Env",
+    "icon": "♻️",
+    "category": "Civil & Earth",
+    "subjects": "Water, waste, pollution control, sustainability and environmental systems.",
+    "careers": "Environmental consultant, water/waste engineer, EHS.",
+    "skills": "GIS, environmental standards, sampling, modelling."
+  },
+  {
+    "id": "petro",
+    "name": "Petroleum Engineering",
+    "code": "Petro",
+    "icon": "🛢️",
+    "category": "Civil & Earth",
+    "subjects": "Reservoirs, drilling, production and energy systems.",
+    "careers": "Drilling, reservoir, production and energy roles.",
+    "skills": "Geoscience basics, simulation, safety."
+  },
+  {
+    "id": "mining",
+    "name": "Mining Engineering",
+    "code": "Mining",
+    "icon": "⛏️",
+    "category": "Civil & Earth",
+    "subjects": "Mine planning, mineral extraction, ventilation and safety.",
+    "careers": "Mine planning, operations, safety, geology-linked roles.",
+    "skills": "Mine software, surveying, safety and regulations."
+  }
+]

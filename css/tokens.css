@@ -1,0 +1,21 @@
+:root {
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --ink: #172033;
+  --muted: #64748b;
+  --line: #e4e9f1;
+  --blue: #315efb;
+  --blue-dark: #2548c7;
+  --blue2: #eaf0ff;
+  --nav: #101827;
+  --green: #087f5b;
+  --green-bg: #e6f7f0;
+  --amber: #9a5b00;
+  --amber-bg: #fff3dd;
+  --radius-sm: 10px;
+  --radius-md: 13px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 3px 12px #16213b08;
+  --shadow-nav: 0 4px 20px #0b122022;
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}

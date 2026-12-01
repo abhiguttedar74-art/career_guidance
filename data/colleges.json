@@ -1,0 +1,873 @@
+[
+  {
+    "id": "cit-coorg",
+    "name": "Coorg Institute of Technology (CIT), Coorg",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Ponnampet, Coorg (Kodagu), Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Preferred · Regional",
+    "preferred": true,
+    "url": "https://www.citcoorg.edu.in/"
+  },
+  {
+    "id": "iit-madras",
+    "name": "IIT Madras",
+    "type": "IIT",
+    "stateGroup": "Other",
+    "location": "Chennai, Tamil Nadu",
+    "admissionRoute": "JEE Advanced → JoSAA",
+    "tier": "National · Top Tier",
+    "url": "https://www.iitm.ac.in/"
+  },
+  {
+    "id": "iit-bombay",
+    "name": "IIT Bombay",
+    "type": "IIT",
+    "stateGroup": "Other",
+    "location": "Mumbai, Maharashtra",
+    "admissionRoute": "JEE Advanced → JoSAA",
+    "tier": "National · Top Tier",
+    "url": "https://www.iitb.ac.in/"
+  },
+  {
+    "id": "iit-delhi",
+    "name": "IIT Delhi",
+    "type": "IIT",
+    "stateGroup": "Other",
+    "location": "New Delhi",
+    "admissionRoute": "JEE Advanced → JoSAA",
+    "tier": "National · Top Tier",
+    "url": "https://home.iitd.ac.in/"
+  },
+  {
+    "id": "nit-trichy",
+    "name": "NIT Tiruchirappalli",
+    "type": "NIT",
+    "stateGroup": "Other",
+    "location": "Tiruchirappalli, Tamil Nadu",
+    "admissionRoute": "JEE Main → JoSAA / CSAB",
+    "tier": "National · Top Tier",
+    "url": "https://www.nitt.edu/"
+  },
+  {
+    "id": "nit-warangal",
+    "name": "NIT Warangal",
+    "type": "NIT",
+    "stateGroup": "Other",
+    "location": "Warangal, Telangana",
+    "admissionRoute": "JEE Main → JoSAA / CSAB",
+    "tier": "National · Top Tier",
+    "url": "https://www.nitw.ac.in/"
+  },
+  {
+    "id": "iisc-bengaluru",
+    "name": "IISc Bengaluru",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "Programme-specific admission route; verify UG eligibility",
+    "tier": "National · Premier Research",
+    "url": "https://iisc.ac.in/"
+  },
+  {
+    "id": "iit-dharwad",
+    "name": "IIT Dharwad",
+    "type": "IIT",
+    "stateGroup": "Karnataka",
+    "location": "Dharwad, Karnataka",
+    "admissionRoute": "JEE Advanced → JoSAA",
+    "tier": "National · Top Tier",
+    "url": "https://www.iitdh.ac.in/"
+  },
+  {
+    "id": "nitk-surathkal",
+    "name": "NITK Surathkal",
+    "type": "NIT",
+    "stateGroup": "Karnataka",
+    "location": "Surathkal, Mangaluru, Karnataka",
+    "admissionRoute": "JEE Main → JoSAA / CSAB",
+    "tier": "National · Top Tier",
+    "url": "https://www.nitk.ac.in/"
+  },
+  {
+    "id": "iiit-dharwad",
+    "name": "IIIT Dharwad",
+    "type": "IIIT",
+    "stateGroup": "Karnataka",
+    "location": "Dharwad, Karnataka",
+    "admissionRoute": "JEE Main → JoSAA / CSAB",
+    "tier": "National · Institute of National Importance",
+    "url": "https://iiitdwd.ac.in/"
+  },
+  {
+    "id": "iiit-bengaluru",
+    "name": "IIIT Bengaluru",
+    "type": "IIIT",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "Check current institute admission notice (JEE Main / integrated programmes)",
+    "tier": "Top Tier · Deemed",
+    "url": "https://www.iiitb.ac.in/"
+  },
+  {
+    "id": "uvce",
+    "name": "University Visvesvaraya College of Engineering (UVCE)",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "Top Tier · State Public",
+    "url": "https://uvce.ac.in/"
+  },
+  {
+    "id": "ubdtce-davanagere",
+    "name": "University B.D.T. College of Engineering (UBDTCE)",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Davanagere, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "State University Constituent",
+    "url": "https://www.ubdtce.org/"
+  },
+  {
+    "id": "gsksjti-bengaluru",
+    "name": "Government S.K.S.J.T. Institute of Engineering (GSKSJTI)",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "State Government",
+    "url": "https://www.gsksjti.ac.in/"
+  },
+  {
+    "id": "gec-hassan",
+    "name": "Government Engineering College, Hassan",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Hassan, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "http://www.gechassan.ac.in/"
+  },
+  {
+    "id": "gec-ramanagara",
+    "name": "Government Engineering College, Ramanagara",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Ramanagara, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "http://dte.karnataka.gov.in/institutes/gecr/ramanagara/"
+  },
+  {
+    "id": "gec-kr-pet",
+    "name": "Government Engineering College, K.R. Pet (Mandya)",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "K.R. Pet, Mandya, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "https://dte.karnataka.gov.in/Institutes/geckrpet/"
+  },
+  {
+    "id": "gec-chamarajanagar",
+    "name": "Government Engineering College, Chamarajanagar",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Chamarajanagar, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "http://www.gec-chamarajanagara.ac.in/"
+  },
+  {
+    "id": "gec-haveri",
+    "name": "Government Engineering College, Haveri",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Haveri, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "https://gec.karnataka.gov.in/gechaveri"
+  },
+  {
+    "id": "gec-karwar",
+    "name": "Government Engineering College, Karwar",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Karwar, Uttara Kannada, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "https://gec.karnataka.gov.in/geckarwar"
+  },
+  {
+    "id": "gec-raichur",
+    "name": "Government Engineering College, Raichur",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Raichur, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "https://gec.karnataka.gov.in/gecraichur"
+  },
+  {
+    "id": "gec-bidar",
+    "name": "Government Engineering College, Bidar",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Bidar, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "https://dte.karnataka.gov.in/institutes/gecbidar"
+  },
+  {
+    "id": "gec-talakal",
+    "name": "Government Engineering College, Talakal (Koppal)",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Talakal, Koppal, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "http://dte.karnataka.gov.in/institutes/gectalakal/"
+  },
+  {
+    "id": "gec-gangavathi",
+    "name": "Government Engineering College, Gangavathi",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Gangavathi, Koppal, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "https://gec.karnataka.gov.in/"
+  },
+  {
+    "id": "gec-huvinahadagali",
+    "name": "Government Engineering College, Huvinahadagali",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Huvinahadagali, Vijayanagara, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "http://dte.karnataka.gov.in/institutes/gechh"
+  },
+  {
+    "id": "gec-nargund",
+    "name": "Government Engineering College, Nargund",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Nargund, Gadag, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "http://dte.karnataka.gov.in/institutes/gecnaragund"
+  },
+  {
+    "id": "gec-challakere",
+    "name": "Government Engineering College, Challakere",
+    "type": "Government",
+    "stateGroup": "Karnataka",
+    "location": "Challakere, Chitradurga, Karnataka",
+    "admissionRoute": "KEA UGCET counselling",
+    "tier": "District Government",
+    "url": "https://dte.karnataka.gov.in/"
+  },
+  {
+    "id": "rvce",
+    "name": "R.V. College of Engineering (RVCE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Top Tier · Autonomous",
+    "url": "https://rvce.edu.in/"
+  },
+  {
+    "id": "msrit",
+    "name": "M.S. Ramaiah Institute of Technology (MSRIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Top Tier · Autonomous",
+    "url": "https://www.msrit.edu/"
+  },
+  {
+    "id": "bmsce",
+    "name": "B.M.S. College of Engineering (BMSCE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Top Tier · Autonomous",
+    "url": "https://bmsce.ac.in/"
+  },
+  {
+    "id": "pes-university",
+    "name": "PES University",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / PESSAT / JEE Main / university admission route",
+    "tier": "Top Tier · Private University",
+    "url": "https://www.pes.edu/"
+  },
+  {
+    "id": "mit-manipal",
+    "name": "Manipal Institute of Technology (MIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Manipal, Udupi, Karnataka",
+    "admissionRoute": "MET / applicable university admission route",
+    "tier": "Top Tier · Deemed University",
+    "url": "https://manipal.edu/mit.html"
+  },
+  {
+    "id": "sjce-mysuru",
+    "name": "JSS Science & Technology University (SJCE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Mysuru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / university admission route",
+    "tier": "Top Tier · Autonomous / University",
+    "url": "https://www.jssstuniv.in/"
+  },
+  {
+    "id": "nie-mysuru",
+    "name": "The National Institute of Engineering (NIE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Mysuru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Top Tier · Autonomous",
+    "url": "https://nie.ac.in/"
+  },
+  {
+    "id": "sit-tumakuru",
+    "name": "Siddaganga Institute of Technology (SIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Tumakuru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Top Tier · Autonomous",
+    "url": "https://www.sit.ac.in/"
+  },
+  {
+    "id": "kle-tech",
+    "name": "KLE Technological University (BVBCET)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Hubballi, Karnataka",
+    "admissionRoute": "KEA / COMEDK / university admission notice",
+    "tier": "Top Tier · Private University",
+    "url": "https://www.kletech.ac.in/"
+  },
+  {
+    "id": "nmamit-nitte",
+    "name": "NMAM Institute of Technology (NMAMIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Nitte, Karkala, Udupi, Karnataka",
+    "admissionRoute": "NUCAT / KEA / institute route as notified",
+    "tier": "Top Tier · Deemed / Autonomous",
+    "url": "https://nitte.edu.in/nmamit/"
+  },
+  {
+    "id": "dsce",
+    "name": "Dayananda Sagar College of Engineering (DSCE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://www.dsce.edu.in/"
+  },
+  {
+    "id": "bmsit",
+    "name": "B.M.S. Institute of Technology & Management (BMSIT&M)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://bmsit.ac.in/"
+  },
+  {
+    "id": "nmit-bengaluru",
+    "name": "Nitte Meenakshi Institute of Technology (NMIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / NUCAT as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://nitte.edu.in/nmit/"
+  },
+  {
+    "id": "bit-bengaluru",
+    "name": "Bangalore Institute of Technology (BIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · VTU",
+    "url": "https://bit-bangalore.edu.in/"
+  },
+  {
+    "id": "dr-ait-bengaluru",
+    "name": "Dr. Ambedkar Institute of Technology (Dr. AIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / aided & unaided seats",
+    "tier": "Established · Autonomous",
+    "url": "https://drait.edu.in/"
+  },
+  {
+    "id": "sir-mvit",
+    "name": "Sir M. Visvesvaraya Institute of Technology (Sir MVIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · VTU",
+    "url": "https://www.sirmvit.edu/"
+  },
+  {
+    "id": "rnsit",
+    "name": "R.N.S. Institute of Technology (RNSIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://www.rnsit.ac.in/"
+  },
+  {
+    "id": "cmrit",
+    "name": "CMR Institute of Technology (CMRIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://cmrit.ac.in/"
+  },
+  {
+    "id": "bnmit",
+    "name": "B.N.M. Institute of Technology (BNMIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://www.bnmit.org/"
+  },
+  {
+    "id": "nhce",
+    "name": "New Horizon College of Engineering (NHCE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://newhorizoncollegeofengineering.in/"
+  },
+  {
+    "id": "mvjce",
+    "name": "MVJ College of Engineering",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://www.mvjce.edu.in/"
+  },
+  {
+    "id": "acharya-it",
+    "name": "Acharya Institute of Technology",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Mid-Tier · VTU",
+    "url": "https://www.acharya.ac.in/"
+  },
+  {
+    "id": "gat-bengaluru",
+    "name": "Global Academy of Technology (GAT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Mid-Tier · Autonomous",
+    "url": "https://www.gat.ac.in/"
+  },
+  {
+    "id": "cambridge-it",
+    "name": "Cambridge Institute of Technology",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Mid-Tier · VTU",
+    "url": "https://engg.cambridge.edu.in/"
+  },
+  {
+    "id": "ksit-bengaluru",
+    "name": "K.S. Institute of Technology (KSIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Mid-Tier · VTU",
+    "url": "https://www.ksit.ac.in/"
+  },
+  {
+    "id": "sapthagiri-bengaluru",
+    "name": "Sapthagiri College of Engineering",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Mid-Tier · VTU",
+    "url": "https://sapthagiri.edu.in/"
+  },
+  {
+    "id": "dbit-bengaluru",
+    "name": "Don Bosco Institute of Technology (DBIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional / Local · VTU",
+    "url": "https://dbit.co.in/"
+  },
+  {
+    "id": "rrce-bengaluru",
+    "name": "Rajarajeswari College of Engineering (RRCE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional / Local · Autonomous",
+    "url": "https://www.rrce.org/"
+  },
+  {
+    "id": "oxford-bengaluru",
+    "name": "The Oxford College of Engineering",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional / Local · VTU",
+    "url": "https://www.theoxfordengg.org/"
+  },
+  {
+    "id": "reva-university",
+    "name": "REVA University (Engineering)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / REVA CET",
+    "tier": "Private University",
+    "url": "https://www.reva.edu.in/"
+  },
+  {
+    "id": "jain-university",
+    "name": "JAIN (Deemed-to-be University) — FET",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru / Kanakapura, Karnataka",
+    "admissionRoute": "JET / university admission route",
+    "tier": "Private / Deemed University",
+    "url": "https://www.jainuniversity.ac.in/"
+  },
+  {
+    "id": "christ-university",
+    "name": "CHRIST (Deemed-to-be University) — Engineering",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru (Kengeri), Karnataka",
+    "admissionRoute": "University admission / entrance process",
+    "tier": "Private / Deemed University",
+    "url": "https://christuniversity.in/"
+  },
+  {
+    "id": "presidency-university",
+    "name": "Presidency University — School of Engineering",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bengaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / university admission route",
+    "tier": "Private University",
+    "url": "https://presidencyuniversity.in/"
+  },
+  {
+    "id": "vvce-mysuru",
+    "name": "Vidyavardhaka College of Engineering (VVCE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Mysuru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://vvce.ac.in/"
+  },
+  {
+    "id": "mit-mysuru",
+    "name": "Maharaja Institute of Technology (MIT), Mysore",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Mysuru (Belawadi), Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional / Local · VTU",
+    "url": "https://mitmysore.in/"
+  },
+  {
+    "id": "atme-mysuru",
+    "name": "ATME College of Engineering",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Mysuru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional / Local · VTU",
+    "url": "https://www.theatme.org/"
+  },
+  {
+    "id": "gsss-mysuru",
+    "name": "GSSS Institute of Engineering & Technology for Women",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Mysuru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional · Women's College",
+    "url": "https://gsssietw.ac.in/"
+  },
+  {
+    "id": "pesce-mandya",
+    "name": "P.E.S. College of Engineering (PESCE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Mandya, Karnataka",
+    "admissionRoute": "KEA / COMEDK / aided & unaided seats",
+    "tier": "Established · Autonomous",
+    "url": "https://pesce.ac.in/"
+  },
+  {
+    "id": "bgsit-nagamangala",
+    "name": "BGS Institute of Technology (BGSIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Nagamangala, Mandya, Karnataka",
+    "admissionRoute": "KEA / COMEDK / Adichunchanagiri University",
+    "tier": "Regional / Local",
+    "url": "https://bgsit.ac.in/"
+  },
+  {
+    "id": "mce-hassan",
+    "name": "Malnad College of Engineering (MCE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Hassan, Karnataka",
+    "admissionRoute": "KEA / COMEDK / aided & unaided seats",
+    "tier": "Established · Autonomous",
+    "url": "https://www.mcehassan.ac.in/"
+  },
+  {
+    "id": "ait-chikkamagaluru",
+    "name": "Adichunchanagiri Institute of Technology (AIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Chikkamagaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional · VTU",
+    "url": "https://aitckm.in/"
+  },
+  {
+    "id": "kit-tiptur",
+    "name": "Kalpataru Institute of Technology (KIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Tiptur, Tumakuru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional / Local · VTU",
+    "url": "https://kittiptur.ac.in/"
+  },
+  {
+    "id": "jnnce-shivamogga",
+    "name": "Jawaharlal Nehru National College of Engineering (JNNCE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Shivamogga, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · VTU",
+    "url": "https://www.jnnce.ac.in/"
+  },
+  {
+    "id": "biet-davanagere",
+    "name": "Bapuji Institute of Engineering & Technology (BIET)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Davanagere, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://www.bietdvg.edu/"
+  },
+  {
+    "id": "sjcit-chickballapur",
+    "name": "SJC Institute of Technology (SJCIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Chickballapur, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional · Autonomous",
+    "url": "https://sjcit.ac.in/"
+  },
+  {
+    "id": "sjec-mangaluru",
+    "name": "St Joseph Engineering College (SJEC)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Vamanjoor, Mangaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://sjec.ac.in/"
+  },
+  {
+    "id": "sahyadri-mangaluru",
+    "name": "Sahyadri College of Engineering & Management",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Adyar, Mangaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://sahyadri.edu.in/"
+  },
+  {
+    "id": "canara-mangaluru",
+    "name": "Canara Engineering College",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Benjanapadavu, Bantwal, Mangaluru, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional · VTU",
+    "url": "https://cec.edu.in/"
+  },
+  {
+    "id": "mite-moodabidri",
+    "name": "Mangalore Institute of Technology & Engineering (MITE)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Moodabidri, Dakshina Kannada, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional · Autonomous",
+    "url": "https://mite.ac.in/"
+  },
+  {
+    "id": "alvas-moodabidri",
+    "name": "Alva's Institute of Engineering & Technology (AIET)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Moodabidri, Dakshina Kannada, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional · VTU",
+    "url": "https://aiet.org.in/"
+  },
+  {
+    "id": "vcet-puttur",
+    "name": "Vivekananda College of Engineering & Technology (VCET)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Puttur, Dakshina Kannada, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional / Local · VTU",
+    "url": "https://vcetputtur.ac.in/"
+  },
+  {
+    "id": "kvgce-sullia",
+    "name": "K.V.G. College of Engineering",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Sullia, Dakshina Kannada, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional / Local · VTU",
+    "url": "https://kvgengg.com/"
+  },
+  {
+    "id": "sdmcet-dharwad",
+    "name": "SDM College of Engineering & Technology (SDMCET)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Dharwad, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://sdmcet.ac.in/"
+  },
+  {
+    "id": "git-belagavi",
+    "name": "KLS Gogte Institute of Technology (GIT)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Belagavi, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Established · Autonomous",
+    "url": "https://www.git.edu/"
+  },
+  {
+    "id": "bec-bagalkot",
+    "name": "Basaveshwar Engineering College (BEC)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bagalkot, Karnataka",
+    "admissionRoute": "KEA / COMEDK / aided & unaided seats",
+    "tier": "Established · Autonomous",
+    "url": "https://becbgk.edu.in/"
+  },
+  {
+    "id": "bldea-vijayapura",
+    "name": "BLDEA's V.P. Dr. P.G. Halakatti College of Engineering & Technology",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Vijayapura, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional · VTU",
+    "url": "https://bldeacet.ac.in/"
+  },
+  {
+    "id": "pda-kalaburagi",
+    "name": "Poojya Doddappa Appa College of Engineering (PDA)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Kalaburagi, Karnataka",
+    "admissionRoute": "KEA / COMEDK / aided & unaided seats",
+    "tier": "Established · Autonomous",
+    "url": "https://www.pdacek.ac.in/"
+  },
+  {
+    "id": "rymec-ballari",
+    "name": "Rao Bahadur Y. Mahabaleswarappa Engineering College (RYMEC)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Ballari, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional · VTU",
+    "url": "https://rymec.in/"
+  },
+  {
+    "id": "bitm-ballari",
+    "name": "Ballari Institute of Technology & Management (BITM)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Ballari, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional · Autonomous",
+    "url": "https://www.bitm.edu.in/"
+  },
+  {
+    "id": "gndec-bidar",
+    "name": "Guru Nanak Dev Engineering College (GNDEC)",
+    "type": "Private",
+    "stateGroup": "Karnataka",
+    "location": "Bidar, Karnataka",
+    "admissionRoute": "KEA / COMEDK / institute route as notified",
+    "tier": "Regional / Local · VTU",
+    "url": "http://www.gndec.ac.in/"
+  }
+]

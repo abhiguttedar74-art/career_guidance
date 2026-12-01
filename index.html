@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101827" />
+  <meta name="description" content="Explore engineering branches, entrance exams, colleges, fee routes, scholarships and career roadmaps across India with Karnataka-focused details." />
+  <meta property="og:title" content="Career Guidance | Engineering &amp; Education Roadmaps" />
+  <meta property="og:description" content="India-wide engineering and higher-education guide with Karnataka-focused admissions, fees, scholarships, and career roadmaps." />
+  <meta property="og:type" content="website" />
+  <title>Career Guidance | Engineering &amp; Education Roadmaps</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="top">
+    <div class="shell topin">
+      <div class="brand">Career <span>Guidance</span></div>
+      <button class="menu" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav">☰</button>
+      <nav class="nav" id="nav" aria-label="Primary sections">
+        <button class="active" type="button" data-tab="home" aria-current="page">Home</button>
+        <button type="button" data-tab="branches">Branches</button>
+        <button type="button" data-tab="exams">Entrance exams</button>
+        <button type="button" data-tab="colleges">Colleges</button>
+        <button type="button" data-tab="fees">Fees</button>
+        <button type="button" data-tab="scholarships">Scholarships</button>
+        <button type="button" data-tab="careers">Career roadmaps</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="shell">
+      <div id="loadError" class="error-banner" role="alert" hidden></div>
+    </div>
+
+    <section id="home" class="section section-home active">
+      <section class="hero">
+        <div class="shell">
+          <div class="eyebrow">India-wide • Karnataka detailed</div>
+          <h1>Your next step.<br />Made clearer.</h1>
+          <p>Explore engineering branches, entrance exams, colleges, fee routes, scholarships and career options — from school to your first job and beyond.</p>
+          <div class="hero-actions">
+            <button class="btn light" type="button" data-go-tab="branches">Explore branches →</button>
+            <button class="btn ghost" type="button" data-go-tab="colleges">Find colleges</button>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>20+</b><small>Engineering pathways</small></div>
+            <div class="stat"><b>10+</b><small>Entrance &amp; career exams</small></div>
+            <div class="stat"><b>4 years</b><small>Degree roadmap</small></div>
+            <div class="stat"><b>India</b><small>With Karnataka focus</small></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="shell">
+        <section class="section active" aria-labelledby="home-guides-heading">
+          <div class="heading">
+            <div>
+              <h2 id="home-guides-heading">Start with what you need</h2>
+              <p>Choose a guide to explore.</p>
+            </div>
+          </div>
+          <div class="grid">
+            <article class="card">
+              <div class="icon" aria-hidden="true">🎓</div>
+              <h3>After 10th &amp; 12th</h3>
+              <p>Compare diploma, PUC, engineering and degree routes.</p>
+              <div class="card-actions"><button class="btn" type="button" data-go-tab="careers">Explore pathways</button></div>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">🧭</div>
+              <h3>Choose a branch</h3>
+              <p>Understand what you study, compare branches, and see careers each leads to.</p>
+              <div class="card-actions"><button class="btn" type="button" data-go-tab="branches">Browse branches</button></div>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">🏫</div>
+              <h3>Find a college</h3>
+              <p>Explore and shortlist government, national and private institutions.</p>
+              <div class="card-actions"><button class="btn" type="button" data-go-tab="colleges">College directory</button></div>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">💰</div>
+              <h3>Plan your budget</h3>
+              <p>Understand counselling fees, private fees and management admission.</p>
+              <div class="card-actions"><button class="btn" type="button" data-go-tab="fees">View fee guide</button></div>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">📚</div>
+              <h3>Scholarships</h3>
+              <p>Find official portals and check scheme eligibility before applying.</p>
+              <div class="card-actions"><button class="btn" type="button" data-go-tab="scholarships">Find support</button></div>
+            </article>
+            <article class="card">
+              <div class="icon" aria-hidden="true">🚀</div>
+              <h3>After graduation</h3>
+              <p>Compare jobs, GATE, higher studies and government careers.</p>
+              <div class="card-actions"><button class="btn" type="button" data-go-tab="careers">Build a roadmap</button></div>
+            </article>
+          </div>
+          <div class="notice">
+            <b>Important:</b> Cutoffs, fees, seat availability and scholarship deadlines change by year, category, quota, branch and counselling round. Always confirm the current official notification before paying or applying.
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section id="branches" class="section" hidden>
+      <div class="shell">
+        <div class="heading">
+          <div>
+            <h2>Engineering branches</h2>
+            <p>Search any branch to see subjects, skills and career directions, or select up to 3 to compare side by side.</p>
+          </div>
+        </div>
+        <div class="toolbar">
+          <input class="field" id="branchSearch" type="search" placeholder="Search branches, e.g. robotics, cyber..." aria-label="Search engineering branches" />
+          <select class="field" id="branchCategory" aria-label="Filter branches by category">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+        <div class="compare-bar hidden" id="compareBar" aria-live="polite">
+          <span id="compareSummary"></span>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn sm light" id="openCompareBtn" type="button">Compare selected</button>
+            <button class="btn sm ghost" id="clearCompareBtn" type="button">Clear</button>
+          </div>
+        </div>
+        <div class="grid" id="branchGrid"></div>
+      </div>
+    </section>
+
+    <section id="exams" class="section" hidden>
+      <div class="shell">
+        <div class="heading">
+          <div>
+            <h2>Entrance &amp; competitive exams</h2>
+            <p>Know what each exam is used for and where to check official updates.</p>
+          </div>
+        </div>
+        <div class="toolbar">
+          <input class="field" id="examSearch" type="search" placeholder="Search exams, e.g. KCET, JEE, GATE..." aria-label="Search entrance exams" />
+          <select class="field" id="examLevel" aria-label="Filter exams by level">
+            <option value="all">All levels</option>
+            <option value="Undergraduate">Undergraduate</option>
+            <option value="Counselling">Counselling</option>
+            <option value="Postgraduate">Postgraduate</option>
+          </select>
+        </div>
+        <div class="grid" id="examGrid"></div>
+        <div class="info">
+          For Karnataka engineering admissions, track KEA UGCET/KCET and COMEDK separately. For IITs, NITs, IIITs and participating GFTIs, follow JEE Main/Advanced and JoSAA rules.
+        </div>
+      </div>
+    </section>
+
+    <section id="colleges" class="section" hidden>
+      <div class="shell">
+        <div class="heading">
+          <div>
+            <h2>College explorer</h2>
+            <p>Illustrative shortlist. Save institutions locally and verify current-year cutoffs through official counselling portals.</p>
+          </div>
+        </div>
+        <div class="toolbar">
+          <input class="field" id="collegeSearch" type="search" placeholder="Search college or city..." aria-label="Search college or city" />
+          <select class="field" id="collegeType" aria-label="Filter by institution type">
+            <option value="all">All institution types</option>
+            <option value="IIT">IIT</option>
+            <option value="NIT">NIT</option>
+            <option value="IIIT">IIIT</option>
+            <option value="Government">Government / public</option>
+            <option value="Private">Private</option>
+          </select>
+          <select class="field" id="collegeState" aria-label="Filter by location">
+            <option value="all">All locations</option>
+            <option value="Karnataka">Karnataka</option>
+            <option value="Other">Outside Karnataka</option>
+          </select>
+          <label class="check-pill">
+            <input id="savedOnlyToggle" type="checkbox" />
+            <span id="savedOnlyLabel">Saved (0)</span>
+          </label>
+        </div>
+        <p class="small" id="collegeCount" aria-live="polite"></p>
+        <div class="list" id="collegeList"></div>
+        <div class="notice">
+          A college's presence here is not a ranking or admission guarantee. Check accreditation, branch-specific placement data, total cost, hostel costs, refund rules and official approval status.
+        </div>
+      </div>
+    </section>
+
+    <section id="fees" class="section" hidden>
+      <div class="shell">
+        <div class="heading">
+          <div>
+            <h2>Fee structure planner</h2>
+            <p>Understand the major admission routes before comparing offers.</p>
+          </div>
+        </div>
+        <div class="tablewrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Route / institution</th>
+                <th>Indicative tuition range</th>
+                <th>What to verify</th>
+              </tr>
+            </thead>
+            <tbody id="feeTableBody"></tbody>
+          </table>
+        </div>
+        <div class="notice">
+          <b>Do not rely on a single “management fee” number.</b> Ask the college for a signed, year-wise breakup covering tuition, admission, university, examination, hostel, transport and refundable deposits. Pay only through official channels and collect receipts.
+        </div>
+        <div class="card">
+          <h3>Quick budget calculator</h3>
+          <p>Estimate tuition over the full course. This is a simple planning tool, not a college quotation.</p>
+          <div class="toolbar">
+            <label class="field-label">
+              Annual tuition (₹)
+              <input class="field" id="annualFee" type="number" min="0" value="130000" />
+            </label>
+            <label class="field-label">
+              Course duration
+              <select class="field" id="duration">
+                <option value="4">4 years</option>
+                <option value="3">3 years</option>
+                <option value="5">5 years</option>
+              </select>
+            </label>
+          </div>
+          <div class="info" id="feeTotal" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scholarships" class="section" hidden>
+      <div class="shell">
+        <div class="heading">
+          <div>
+            <h2>Scholarship &amp; financial aid finder</h2>
+            <p>Start with official portals; eligibility and deadlines depend on the scheme.</p>
+          </div>
+        </div>
+        <div class="grid" id="scholarshipsGrid"></div>
+        <div class="notice">
+          Never assume a scholarship is automatic. Confirm scheme eligibility, income limits, institution/course approval, renewal conditions and the current application deadline on the official portal.
+        </div>
+      </div>
+    </section>
+
+    <section id="careers" class="section" hidden>
+      <div class="shell">
+        <div class="heading">
+          <div>
+            <h2>Career roadmaps</h2>
+            <p>Choose your current stage and see practical next steps.</p>
+          </div>
+        </div>
+        <div class="toolbar">
+          <select class="field" id="stageSelect" aria-label="Select current academic stage"></select>
+          <select class="field" id="goalSelect" aria-label="Select target goal"></select>
+        </div>
+        <div class="road" id="roadmap"></div>
+        <div class="card" style="margin-top:16px">
+          <h3>Government &amp; public-sector career exams</h3>
+          <p>Possible routes for eligible engineering graduates (requirements vary by post and notification):</p>
+          <div id="govtExamsList"></div>
+          <p class="small">Not every exam accepts every branch. Check the exact discipline, degree, age and other eligibility in each official notification.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <b>Career Guidance</b>
+      <p>Explore. Compare. Plan your next step.</p>
+      <p class="small">Independent student information guide. Not affiliated with KEA, NTA, JoSAA, COMEDK or any college. Always verify current-year details with official authorities.</p>
+      <p>
+        <a href="https://www.nirfindia.org/" target="_blank" rel="noopener noreferrer">NIRF</a> ·
+        <a href="https://nta.ac.in/" target="_blank" rel="noopener noreferrer">NTA</a> ·
+        <a href="https://josaa.nic.in/" target="_blank" rel="noopener noreferrer">JoSAA</a> ·
+        <a href="https://www.comedk.org/" target="_blank" rel="noopener noreferrer">COMEDK</a> ·
+        <a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="noopener noreferrer">KEA</a> ·
+        <a href="https://scholarships.gov.in/" target="_blank" rel="noopener noreferrer">NSP</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="modalback" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal">
+      <div class="modalhead">
+        <div>
+          <span class="tag" id="modalEyebrow">Branch guide</span>
+          <h2 id="modalTitle"></h2>
+        </div>
+        <button class="close" id="modalCloseBtn" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

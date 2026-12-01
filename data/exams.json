@@ -1,0 +1,82 @@
+[
+  {
+    "id": "kcet",
+    "name": "KCET / UGCET",
+    "scope": "Karnataka",
+    "level": "Undergraduate",
+    "description": "KEA route for eligible Karnataka candidates seeking state-quota professional course seats.",
+    "url": "https://cetonline.karnataka.gov.in/kea/"
+  },
+  {
+    "id": "comedk",
+    "name": "COMEDK UGET",
+    "scope": "Karnataka private colleges",
+    "level": "Undergraduate",
+    "description": "Entrance test and centralized counselling for participating member engineering colleges.",
+    "url": "https://www.comedk.org/"
+  },
+  {
+    "id": "jee-main",
+    "name": "JEE Main",
+    "scope": "National",
+    "level": "Undergraduate",
+    "description": "Admission route for NITs, IIITs and participating institutes; also qualifying route for JEE Advanced.",
+    "url": "https://jeemain.nta.nic.in/"
+  },
+  {
+    "id": "jee-advanced",
+    "name": "JEE Advanced",
+    "scope": "IIT admission",
+    "level": "Undergraduate",
+    "description": "For eligible JEE Main qualifiers seeking IIT undergraduate admission.",
+    "url": "https://jeeadv.ac.in/"
+  },
+  {
+    "id": "josaa",
+    "name": "JoSAA counselling",
+    "scope": "National",
+    "level": "Counselling",
+    "description": "Central seat allocation for IITs, NITs, IIITs and other participating GFTIs.",
+    "url": "https://josaa.nic.in/"
+  },
+  {
+    "id": "bitsat",
+    "name": "BITSAT",
+    "scope": "BITS campuses",
+    "level": "Undergraduate",
+    "description": "Admission test for eligible undergraduate programmes at BITS campuses.",
+    "url": "https://www.bitsadmission.com/"
+  },
+  {
+    "id": "viteee",
+    "name": "VITEEE",
+    "scope": "VIT",
+    "level": "Undergraduate",
+    "description": "Entrance/admission route for VIT undergraduate engineering programmes.",
+    "url": "https://viteee.vit.ac.in/"
+  },
+  {
+    "id": "srmjeee",
+    "name": "SRMJEEE",
+    "scope": "SRMIST",
+    "level": "Undergraduate",
+    "description": "Entrance/admission route for SRM engineering programmes.",
+    "url": "https://www.srmist.edu.in/"
+  },
+  {
+    "id": "gate",
+    "name": "GATE",
+    "scope": "Postgraduate / recruitment",
+    "level": "Postgraduate",
+    "description": "Graduate Aptitude Test in Engineering; used by institutions and some recruiters as specified.",
+    "url": "https://gate2026.iisc.ac.in/"
+  },
+  {
+    "id": "cuet-ug",
+    "name": "CUET (UG)",
+    "scope": "Selected UG programmes",
+    "level": "Undergraduate",
+    "description": "Common entrance test for participating universities and programmes; check whether the target course accepts it.",
+    "url": "https://cuet.nta.nic.in/"
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "stages": [
+    { "id": "10th", "label": "After 10th" },
+    { "id": "12th", "label": "After 12th / PUC" },
+    { "id": "1", "label": "Engineering – 1st year" },
+    { "id": "2", "label": "Engineering – 2nd year" },
+    { "id": "3", "label": "Engineering – 3rd year" },
+    { "id": "4", "label": "Engineering – 4th year" },
+    { "id": "graduate", "label": "After graduation" }
+  ],
+  "goals": [
+    { "id": "engineering", "label": "Engineering degree" },
+    { "id": "job", "label": "Industry job" },
+    { "id": "higher", "label": "Higher studies" },
+    { "id": "government", "label": "Government career" }
+  ],
+  "byStage": {
+    "10th": [
+      ["01", "Choose a stream", "Select PUC / Class 11–12 with the subjects required for your intended degree."],
+      ["02", "Build foundations", "Strengthen mathematics, physics, chemistry and problem-solving."],
+      ["03", "Explore routes", "Compare diploma, lateral entry and 12th-based engineering admission rules."],
+      ["04", "Plan ahead", "Track entrance exams, eligibility, costs and application dates."]
+    ],
+    "12th": [
+      ["01", "Check eligibility", "Review subject and marks requirements for each exam and institution."],
+      ["02", "Choose exams", "Shortlist KCET, COMEDK, JEE Main, BITSAT or other relevant routes."],
+      ["03", "Compare colleges", "Use official seat matrices, cutoffs, fees, location and branch outcomes."],
+      ["04", "Counselling & enrolment", "Register, verify documents, fill options and confirm allotment through official portals."]
+    ],
+    "1": [
+      ["01", "Master basics", "Programming / mathematics / core branch fundamentals."],
+      ["02", "Explore", "Try introductory projects, clubs, labs and technical communities."],
+      ["03", "Build habits", "Learn Git, documentation, communication and consistent study."],
+      ["04", "Review direction", "Explore career paths and scholarship renewal requirements."]
+    ],
+    "2": [
+      ["01", "Strengthen core", "Study data structures or branch-specific core subjects."],
+      ["02", "Build projects", "Complete one meaningful project and document your work."],
+      ["03", "Get experience", "Apply for internships, workshops and faculty projects."],
+      ["04", "Explore exams", "Understand GATE, higher study and public-sector eligibility early."]
+    ],
+    "3": [
+      ["01", "Choose a direction", "Select a job domain, higher studies or government-exam pathway."],
+      ["02", "Prepare portfolio", "Projects, internship outcomes, GitHub / design portfolio and resume."],
+      ["03", "Practice selection", "Technical interviews, aptitude, communication or GATE syllabus."],
+      ["04", "Apply early", "Track campus placements, internships and exam notifications."]
+    ],
+    "4": [
+      ["01", "Complete strongly", "Prioritize final-year subjects, project and graduation requirements."],
+      ["02", "Prepare applications", "Resume, references, transcripts and entrance exam forms."],
+      ["03", "Compare offers", "Evaluate role, learning, location, compensation and total study cost."],
+      ["04", "Transition", "Join a role, prepare for postgraduate study or eligible recruitment exams."]
+    ],
+    "graduate": [
+      ["01", "Set a target", "Choose industry, M.Tech / MS, MBA, research or government recruitment."],
+      ["02", "Check eligibility", "Confirm degree discipline, marks, age, exam and experience requirements."],
+      ["03", "Prepare evidence", "Build a portfolio, exam score, statement of purpose or interview readiness."],
+      ["04", "Apply & compare", "Use official portals and compare costs, outcomes and conditions."]
+    ]
+  },
+  "goalOverrides": {
+    "graduate:job": [
+      ["01", "Select roles", "Shortlist job titles aligned with your branch and skills."],
+      ["02", "Prove ability", "Build projects, portfolio, certifications and practical experience."],
+      ["03", "Interview", "Prepare technical, aptitude and behavioural interviews."],
+      ["04", "Evaluate offers", "Compare role, salary, benefits, location and growth."]
+    ],
+    "higher": [
+      ["01", "Choose programme", "Compare M.Tech, MS, MBA, research or specialist diplomas."],
+      ["02", "Check entrance", "Review GATE, GRE, GMAT or university-specific requirements."],
+      ["03", "Prepare profile", "Build grades, projects, references, test scores and statement of purpose."],
+      ["04", "Fund & apply", "Compare tuition, assistantships, scholarships and living costs."]
+    ],
+    "government": [
+      ["01", "Pick eligible exams", "Check GATE, UPSC ESE, ISRO, DRDO, SSC JE or state recruitment."],
+      ["02", "Read notification", "Confirm branch, degree, age, marks and category requirements."],
+      ["03", "Prepare syllabus", "Create a realistic plan using the official syllabus and past papers."],
+      ["04", "Apply & track", "Use official recruitment portals and monitor notices."]
+    ]
+  },
+  "govtExams": [
+    "GATE → M.Tech / PSU recruitment",
+    "UPSC Engineering Services (ESE)",
+    "ISRO recruitment",
+    "DRDO recruitment",
+    "SSC JE (eligible branches)",
+    "State AE / JE recruitment",
+    "Banking / general graduate exams"
+  ]
+}

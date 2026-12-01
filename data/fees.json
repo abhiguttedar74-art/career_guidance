@@ -1,0 +1,77 @@
+{
+  "routes": [
+    {
+      "route": "Karnataka government engineering seats",
+      "range": "Varies by college and branch; some 2026 categories around ₹29,985–₹47,100/year",
+      "verify": "KEA fee order, category, college-specific charges"
+    },
+    {
+      "route": "Karnataka private college – KEA quota",
+      "range": "2026 reported fee categories around ₹1.20–₹1.30 lakh/year",
+      "verify": "Exact college, seat type and official KEA order"
+    },
+    {
+      "route": "COMEDK quota",
+      "range": "Often higher than KCET; check current course/college fee matrix",
+      "verify": "COMEDK official fee & seat matrix"
+    },
+    {
+      "route": "Management / institute quota",
+      "range": "College- and branch-specific; can vary substantially",
+      "verify": "Written official fee breakup, university fees, refund policy, receipt"
+    },
+    {
+      "route": "IIT / NIT / IIIT / GFTI",
+      "range": "Institute-specific; waivers and scholarships may apply",
+      "verify": "Institute fee notice and category/income-based remission"
+    }
+  ],
+  "scholarships": [
+    {
+      "tag": "Central government",
+      "tagStyle": "green",
+      "title": "National Scholarship Portal (NSP)",
+      "description": "Central and centrally sponsored schemes, including merit and welfare-based support.",
+      "url": "https://scholarships.gov.in/",
+      "linkText": "Open official NSP ↗"
+    },
+    {
+      "tag": "Karnataka",
+      "tagStyle": "default",
+      "title": "State Scholarship Portal (SSP)",
+      "description": "Check post-matric and department-linked schemes for eligible Karnataka students.",
+      "url": "https://ssp.postmatric.karnataka.gov.in/",
+      "linkText": "Open SSP ↗"
+    },
+    {
+      "tag": "Institute aid",
+      "tagStyle": "default",
+      "title": "College fee remission",
+      "description": "Many institutions publish tuition remission, freeships or need-based assistance.",
+      "note": "Ask the institute scholarship office for its current policy."
+    },
+    {
+      "tag": "Entrance route",
+      "tagStyle": "default",
+      "title": "SNQ / fee concession",
+      "description": "Check Karnataka's Supernumerary Quota and other fee concession rules where applicable.",
+      "url": "https://cetonline.karnataka.gov.in/kea/",
+      "linkText": "Check KEA notices ↗"
+    },
+    {
+      "tag": "National institutes",
+      "tagStyle": "default",
+      "title": "IIT / NIT financial support",
+      "description": "Check institute-specific tuition remission, scholarships and student aid rules.",
+      "url": "https://josaa.nic.in/",
+      "linkText": "JoSAA information ↗"
+    },
+    {
+      "tag": "Before applying",
+      "tagStyle": "amber",
+      "title": "Prepare documents",
+      "description": "Commonly requested: income, caste/category if applicable, marks cards, admission proof, bank details and Aadhaar/OTR where required.",
+      "note": "The exact list is scheme-specific."
+    }
+  ]
+}
